@@ -1,0 +1,99 @@
+/* Custom CSS for UQNP Documentation */
+
+:root {
+  --quantum-blue: #1e88e5;
+  --quantum-purple: #7c4dff;
+  --quantum-green: #00c853;
+  --quantum-orange: #ff6d00;
+}
+
+/* Custom quantum-themed styling */
+.quantum-gradient {
+  background: linear-gradient(45deg, var(--quantum-blue), var(--quantum-purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Code highlighting for quantum operations */
+.highlight .quantum {
+  color: var(--quantum-purple);
+  font-weight: bold;
+}
+
+/* Custom admonitions */
+.md-typeset .admonition.quantum {
+  border-color: var(--quantum-blue);
+}
+
+.md-typeset .admonition.quantum > .admonition-title {
+  background-color: rgba(30, 136, 229, 0.1);
+  border-color: var(--quantum-blue);
+}
+
+.md-typeset .admonition.quantum > .admonition-title::before {
+  background-color: var(--quantum-blue);
+  mask-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z'/%3E%3C/svg%3E");
+}
+
+/* Quantum state notation styling */
+.quantum-state {
+  font-family: 'Fira Code', monospace;
+  background: rgba(124, 77, 255, 0.1);
+  padding: 2px 4px;
+  border-radius: 3px;
+  color: var(--quantum-purple);
+}
+
+/* Protocol flow diagrams */
+.protocol-flow {
+  border: 2px solid var(--quantum-blue);
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1rem 0;
+  background: rgba(30, 136, 229, 0.05);
+}
+
+/* Performance metrics tables */
+.performance-table {
+  border: 1px solid var(--quantum-green);
+}
+
+.performance-table th {
+  background-color: rgba(0, 200, 83, 0.1);
+  color: var(--quantum-green);
+}
+
+/* Code examples with quantum operations */
+.codehilite .k.quantum {
+  color: var(--quantum-purple) !important;
+}
+
+/* Navigation quantum theme */
+.md-nav__title[for="__drawer"] .md-nav__button img {
+  filter: hue-rotate(200deg);
+}
+
+/* Footer customization */
+.md-footer {
+  background: linear-gradient(135deg, 
+    rgba(30, 136, 229, 0.1) 0%, 
+    rgba(124, 77, 255, 0.1) 100%);
+}
+
+/* Responsive quantum diagrams */
+.quantum-diagram {
+  max-width: 100%;
+  height: auto;
+  border: 2px solid var(--quantum-blue);
+  border-radius: 8px;
+  padding: 1rem;
+  background: white;
+}
+
+@media (prefers-color-scheme: dark) {
+  .quantum-diagram {
+    background: var(--md-default-bg-color);
+    border-color: var(--quantum-purple);
+  }
+}
