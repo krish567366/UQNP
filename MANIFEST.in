@@ -1,0 +1,14 @@
+# Universal Quantum Network Protocols (UQNP)
+
+include README.md
+include LICENSE
+include requirements.txt
+include CHANGELOG.md
+recursive-include uqnp *.py
+recursive-include examples *.py
+recursive-include docs *.md *.rst
+recursive-include tests *.py
+global-exclude *.pyc
+global-exclude __pycache__
+global-exclude .git*
+global-exclude .pytest_cache
